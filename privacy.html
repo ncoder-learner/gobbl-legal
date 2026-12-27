@@ -15,87 +15,84 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: September 2026</p>
+  <p class="updated">Last updated: December 26, 2026</p>
+  <p>This policy explains what Gobbl ("we", "the App") collects, why, who receives it, how long it is kept, and the choices you have.</p>
 
-  <p>This Privacy Policy explains what information Gobbl ("we," "the App") collects, how it's used, and your choices regarding that information.</p>
-
-  <h2>1. Information We Collect</h2>
-  <p><strong>Account information:</strong> When you sign up, we collect your email address and any profile information you provide (username, profile photo, etc.), including through Google Sign-In or Sign in with Apple.</p>
-  <p><strong>Meal data:</strong> When you log a meal, we store the meal details you enter, including photos you upload and the location you tag.</p>
-  <p><strong>Location data:</strong> When you tag a location for a meal, we use Google Places API to look up and store the place (name, address, place ID, and coordinates) associated with that meal.</p>
-  <p><strong>Social data:</strong> If you use social features, we store your posts, comments, likes, votes, friend connections, blocks, and any reports you submit.</p>
-  <p><strong>Photos:</strong> Photos you upload are stored securely and associated with your account. When you log a meal, the photo is also sent to our AI provider (see Section 3) to automatically identify the food, cuisine, and emoji shown on your log.</p>
-  <p><strong>Home location (optional):</strong> You may optionally save a home location so that meals eaten at home appear on your Day Trail. Your exact home location is never shown to other users — friends only see a generic "Home" marker on your Day Trail, with no coordinates or address exposed.</p>
-  <p><strong>Name and city (optional):</strong> At signup, you may optionally provide your first name, last name, and city.</p>
-  <p><strong>Diet and health preference data:</strong> If you use the App's diet and health features, we collect the primary goal you select (for example, build muscle, lean or deficit, keto, or maintenance), any dietary restrictions or preferences you set, and macro or calorie targets generated from your selections. We use logged meal data you've already provided to generate weekly summary insights, such as average sodium, calorie, or protein trends. If you connect Google Fit or Health Connect, we access the activity and health data you authorize through those platforms to inform your diet recommendations.</p>
-  <p><strong>Sign in with Apple:</strong> If you sign up or log in using Sign in with Apple, we receive your name and email address (or Apple's private relay email, if you choose to hide your email) as provided by Apple.</p>
-  <p><strong>Push notification token:</strong> If you enable push notifications, we store a device push token (provided by Expo's push service) so we can deliver notifications about activity like likes, comments, and friend requests.</p>
-
-  <h2>2. How We Use Your Information</h2>
-  <p>We use the information above to:</p>
+  <h2>1. What we collect</h2>
   <ul>
-    <li>Operate core App features (logging meals, tagging locations, posting to friends)</li>
-    <li>Show nearby places when you're logging a meal</li>
-    <li>Generate diet and health insights and recommendations based on the goals and data you provide</li>
-    <li>Enforce our Terms of Service, including reviewing reports and blocking abusive users</li>
-    <li>Improve and maintain the App</li>
-  </ul>
-  <p>We do not sell your personal information.</p>
-
-  <h2>3. Third-Party Services</h2>
-  <p>Gobbl relies on the following third-party services to operate:</p>
-  <ul>
-    <li><strong>Supabase</strong> — our backend provider, used for authentication, database storage, file storage (photos), and server-side functions. Supabase stores your account data, meals, posts, photos, and diet/health preference data on our behalf.</li>
-    <li><strong>Google Places API</strong> — used to look up and display nearby locations when you tag a meal.</li>
-    <li><strong>Google Sign-In</strong> — used as an optional way to create an account and log in.</li>
-    <li><strong>Sign in with Apple</strong> — used as an optional way to create an account and log in.</li>
-    <li><strong>Anthropic (Claude)</strong> — when you log a meal, we send the photo to Anthropic's Claude AI to automatically identify the food, cuisine, and emoji shown on your log. Anthropic processes this photo on our behalf to return that result and does not use it to train their models.</li>
-    <li><strong>Google Fit / Health Connect</strong> — if you choose to connect these, we access the activity and health data you authorize to inform diet recommendations shown in the App. You can disconnect at any time in your device or platform settings.</li>
-    <li><strong>Expo push notification service</strong> — used to deliver push notifications to your device (e.g., new likes, comments, or friend requests) using your device's push token.</li>
-  </ul>
-  <p>These services process data on our behalf and are bound by their own privacy and security practices.</p>
-
-  <h2>4. Data Sharing</h2>
-  <p>We share your information only:</p>
-  <ul>
-    <li>With other Gobbl users, as intended by the App's social features (e.g., friends can see your posts, tier list, and profile, subject to your privacy/blocking settings). Diet and health preference data is private to your account and is not shared with other users unless you explicitly choose to share a diet through the App's diet-sharing feature.</li>
-    <li>With service providers listed above, solely to operate the App</li>
-    <li>If required by law</li>
-  </ul>
-  <p>We do not share your data with advertisers or data brokers.</p>
-
-  <h2>5. Blocking and Reporting</h2>
-  <p>If you block another user, that user will no longer be able to see your content, and you will no longer see theirs, across the App. If you report content or a user, the report is stored and reviewed to enforce our Terms of Service.</p>
-
-  <h2>6. Data Retention</h2>
-  <p>We retain your information for as long as your account is active. If you delete your account, we permanently delete your posts, meals, photos, comments, likes, votes, friend connections, blocks, reports, diet and health preference data, and push notification token tied to your account. This action is irreversible.</p>
-  <p>If you can't access the App, you can request account deletion from our web page: <a href="https://ncoder-learner.github.io/gobbl-legal/delete-account.html">delete-account.html</a>.</p>
-
-  <h2>7. Your Choices</h2>
-  <p>You can:</p>
-  <ul>
-    <li>Edit your profile information at any time within the App</li>
-    <li>Change or clear your diet and health preferences at any time within the App</li>
-    <li>Disconnect Google Fit or Health Connect at any time in your device or platform settings</li>
-    <li>Block or report other users</li>
-    <li>Delete your account at any time, which permanently deletes your data as described above</li>
+    <li><strong>Account:</strong> your email address, username, and the name you give us or that Apple or Google shares when you sign in. With Sign in with Apple you can hide your email. City, bio, banner color and profile photo are optional.</li>
+    <li><strong>Meals:</strong> the name, photo, score, notes, time, cuisine, estimated nutrition and place of each meal you log. Photos are optional.</li>
+    <li><strong>Social activity:</strong> your friends, posts, comments, likes, votes, plans, blocks and reports.</li>
+    <li><strong>Location:</strong> if you allow it, your location while you use the App, to suggest where you are eating and show places near you. We do not follow your location in the background and do not keep a history of where you have been. If you tag a meal or plan with a place, we keep that place. If you use your current location and no restaurant is found, we keep that point with the meal.</li>
+    <li><strong>Goals and nutrition:</strong> if you use the Health tab, the goal, diet preferences and targets you choose, and the meals you log there. Only you can see these.</li>
+    <li><strong>Device and usage:</strong> a push notification token if you turn notifications on, app and device identifiers, which screens are opened, features used, device type, and crash and performance reports. We do not record that you opened a health or diet screen.</li>
+    <li><strong>Your choices:</strong> when you agreed to our Terms, and whether you agreed to send photos to Claude.</li>
   </ul>
 
-  <h2>8. Diet and Health Information Disclaimer</h2>
-  <p>Diet and health features in the App are informational only and are not medical advice. Gobbl is not a substitute for consultation with a doctor, dietitian, or other qualified health professional. Any goals, targets, or insights shown in the App are generated from the information you provide and general reference data, not a personalized medical assessment. You should consult a healthcare professional before starting any restrictive diet or making significant changes to your diet or exercise habits, especially if you have an existing medical condition.</p>
+  <h2>2. How we use it</h2>
+  <ul>
+    <li>To run the App: log meals, show friends your posts, suggest places, send notifications.</li>
+    <li>To identify food, estimate nutrition and check that photos are safe for others to see.</li>
+    <li>To keep people safe: filter objectionable text, review reports, remove content and ban accounts.</li>
+    <li>To fix crashes and understand which features are used.</li>
+    <li>To show ads, which are not personalized.</li>
+  </ul>
+  <p>We do not sell your personal information, and we do not track you across other companies' apps and websites.</p>
 
-  <h2>9. Children's Privacy</h2>
-  <p>Gobbl is not directed at children under 13. If we learn we have collected personal information from a child under 13, we will delete it.</p>
+  <h2>3. Photos and artificial intelligence</h2>
+  <p>Before any photo is sent, the latest version of Gobbl asks for your permission. If you agree, the photos you add (meals and your profile photo) are sent to <strong>Anthropic</strong>, the company that makes the Claude AI service. Claude names the food, estimates its nutrition, and checks that the photo is safe to share. We do not send your name, email or location with the photo, although a photo itself can show such things.</p>
+  <p>Older versions of Gobbl may send photos to Claude without asking this question first. Updating to the latest version adds the question, and nothing more is sent unless you agree.</p>
+  <p>If you say no, no photo is sent. You can still log meals without photos and use the rest of the App. You can change your answer any time in Account, under Photo AI.</p>
+  <p>Anthropic processes photos on our behalf. It normally deletes them within 30 days, and may keep content that breaks its usage policy for longer. It does not use them to train its models under its commercial terms. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's retention policy</a>.</p>
 
-  <h2>10. Security</h2>
-  <p>We take reasonable measures to protect your information, including database-level access controls (row-level security) that restrict who can view or modify your data. No method of storage or transmission is 100% secure.</p>
+  <h2>4. Who receives your information</h2>
+  <p>We share information only with other Gobbl users as described below, with the companies that help us run the App, and when the law requires it.</p>
+  <ul>
+    <li><strong>Supabase:</strong> stores your account, meals, posts, photos and everything else you add, and runs our server.</li>
+    <li><strong>Anthropic (Claude):</strong> receives the photos you add. The latest version asks for your permission first.</li>
+    <li><strong>Google Places and Google Maps:</strong> receive the place names you search for and, if you allow location, the location to search near. Place searches go through our server without your name or account. Maps shown in the App may contact Google or Apple directly.</li>
+    <li><strong>Google AdMob:</strong> shows ads in the App. It receives your IP address (which gives an approximate location), app and device identifiers, the ads you saw or tapped, and performance and crash information. We ask only for non-personalized ads rated Teen or lower. We never ask for permission to track you, so on iPhone the advertising identifier is not available to it.</li>
+    <li><strong>Google Firebase Analytics:</strong> receives an app identifier, device type, approximate location from your IP address, and which screens and features you use. We do not send it meal names, places, notes, photos or your email. Its advertising features are off.</li>
+    <li><strong>Google Firebase Crashlytics:</strong> receives crash reports with device and system details and an installation identifier.</li>
+    <li><strong>Expo:</strong> delivers push notifications using your push token and the text of the notification. Apple and Google then deliver them to your device.</li>
+    <li><strong>Google Gmail:</strong> sends the emails about your account, such as the one that confirms your email address. It receives your email address and the text of those emails.</li>
+    <li><strong>Apple and Google sign-in:</strong> confirm who you are if you choose them.</li>
+  </ul>
+  <p>Each company must protect your information and use it only as its agreement with us and its own privacy policy allow. See the policies of <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://expo.dev/privacy">Expo</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
 
-  <h2>11. Changes to This Policy</h2>
-  <p>We may update this Privacy Policy from time to time. Continued use of the App after changes are posted constitutes acceptance of the updated policy.</p>
+  <h2>5. What other people can see</h2>
+  <p>Your username, name, city, profile photo, bio and banner color are visible to other Gobbl users. Posts, comments and meals you share are visible to your friends. Plans are visible to your friends and, if you choose, to their friends. Meals eaten at home show friends only the word "Home", never the address. Discover counts ratings from posted meals to show popular places, and names or shows photos only from your friends.</p>
+  <p>Someone you block can no longer see you, and you no longer see them.</p>
 
-  <h2>12. Contact</h2>
-  <p>Questions about this Privacy Policy can be directed to: <strong>gobbldevofficial@gmail.com</strong></p>
+  <h2>6. Reports and safety</h2>
+  <p>When you report or block someone, we receive the report, who sent it, and a copy of the reported content. We do not tell the person who reported them. We review reports within 24 hours.</p>
 
-  <p><a href="index.html">&larr; Back</a></p>
+  <h2>7. How long we keep it</h2>
+  <ul>
+    <li>We keep your information while your account is open.</li>
+    <li>When you delete a meal, post, comment or plan, it is removed from the App. Reports about it can keep a copy until the report's owner or subject deletes their account.</li>
+    <li>When you delete your account, we delete your profile, meals, photos, posts, comments, plans, friends, reports, goals, choices and push token right away. Copies in our provider's backups are overwritten as those backups expire.</li>
+    <li>Crash reports are kept by Google for about 90 days. Analytics and ad information is kept by Google under its own retention rules and is not tied to your name or email.</li>
+  </ul>
+
+  <h2>8. Your choices</h2>
+  <ul>
+    <li>See and change your profile in Account.</li>
+    <li>Turn Photo AI on or off in Account.</li>
+    <li>Turn camera, photos, location and notifications on or off in your phone's Settings. The App works without them.</li>
+    <li>Delete your account in Account, under Delete account. If you cannot open the App, use our <a href="delete-account.html">account deletion page</a>.</li>
+    <li>Ask us for a copy of your information, or to correct or delete it, by writing to <a href="mailto:gobbldevofficial@gmail.com">gobbldevofficial@gmail.com</a>. Depending on where you live, you may have more rights, and you can complain to your data protection authority.</li>
+  </ul>
+
+  <h2>9. Children</h2>
+  <p>Gobbl is not for children under 13. If we learn that a child under 13 has an account, we delete it.</p>
+
+  <h2>10. Security and where data is kept</h2>
+  <p>Connections are encrypted, and our database limits each person to what they are allowed to see. No system is perfectly secure. Our providers may process information in the United States and other countries.</p>
+
+  <h2>11. Changes and contact</h2>
+  <p>If we change this policy in an important way, we will tell you in the App. Questions: <a href="mailto:gobbldevofficial@gmail.com">gobbldevofficial@gmail.com</a>.</p>
+
+  <p><a href="index.html">← Back</a></p>
 </body>
 </html>
